@@ -15,7 +15,8 @@ cmake --preset example
 cmake --build build
 ```
 
-Run Python and import the built extension module from the build directory
-python
+Run Python and import the built extension module from the build directory.
+```python
 >>> from build.example import add
 >>> add(1,2)
+```
